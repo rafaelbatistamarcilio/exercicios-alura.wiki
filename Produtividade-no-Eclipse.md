@@ -20,7 +20,7 @@ em cima de um atributo de uma classe, da a opção de criar os getters e setters
 
 **digitar syso/syse/syss + Ctrl + espaço :** cria um println 
 
-**alt + shift + R ou ctrl + 2 R**: melhorar o nome de algum elemento
+**alt + shift + R ou ctrl + R**: melhorar o nome de algum elemento
 
 **alt + shift + L**: extrair uma variável a partir de alguma expressão
 
@@ -58,6 +58,8 @@ em cima de um atributo de uma classe, da a opção de criar os getters e setters
 **Ctrl + .    :**  mover o cursor para o erro mais próximo
 
 **Alt + shift + S :** abrir menu do gerador de código
+
+**alt + shift + T : ** abrir o menu de refatoração
 
 **Alt + shift + A :** entrar/sair do modo seleção em bloco
 
