@@ -1,8 +1,11 @@
 ## Principais atalhos:
 
-**Ctrl + 1 :** dicas (exemplos: em um parâmetro de método com uma variável q precisa ser declarada te dá a opção de criar a declaração da variável. Escrever new Classe() e Ctrl + 1 a esquerda do new : cria a declaração com a variável
+**Ctrl + 1 :** dicas (exemplos: 
+em um parâmetro de método com uma variável q precisa ser declarada te dá a opção de criar a declaração da variável. 
+Escrever new Classe() e Ctrl + 1 a esquerda do new : cria a declaração com a variável
+em cima de um atributo de uma classe, da a opção de criar os getters e setters
 
-**Alt + shift + l :** declarar variável
+**Alt + shift + L :** declarar variável
 
 **Ctrl + 3 :** busca menus, procura ações 
 
@@ -10,7 +13,15 @@
 
 **Ctrl + .    :**  mover o cursor para o erro mais próximo
 
-**Alt + shift + a :** entrar/sair do modo seleção em bloco
+**Alt + cima ou baixo :** move a linha do cursor para cima ou para baixo
+
+**Alt + shift + R:** renomeia variáveis/classes/métodos
+
+**Alt + shift + M :** extrai o texto selecionado para um método
+
+**Alt + shift + S :** abrir menu do gerador de código
+
+**Alt + shift + A :** entrar/sair do modo seleção em bloco
 
 **Ctrl + page Up/Dow :** navegar entre arquivos abertos 
 
