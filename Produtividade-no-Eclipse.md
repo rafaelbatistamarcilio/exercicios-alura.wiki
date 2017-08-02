@@ -1,8 +1,7 @@
 # Principais atalhos:
 
 ### Gerais:
-**Ctrl + 1 :** dicas (exemplos: 
-em um parâmetro de método com uma variável q precisa ser declarada te dá a opção de criar a declaração da variável. 
+**Ctrl + 1 :** dicas como: em um parâmetro de método com uma variável q precisa ser declarada te dá a opção de criar a declaração da variável. 
 
 Escrever new Classe() e Ctrl + 1 a esquerda do new : cria a declaração com a variável
 
@@ -33,9 +32,9 @@ em cima de um atributo de uma classe, da a opção de criar os getters e setters
 
 
 ### Buscas:
-**ctrl + shift + R :** buscar arquivos em projetos abertos
+**ctrl + shift + R :** buscar qualquer arquivo em qualquer projeto aberto. Para buscar partes do nome usar *, exemplo: para buscar arquivos com extensão XML buscar por *.xml . Usar as letras maiúsculas de classes como GeradorDeNotasFiscais, buscar por GDNF
 
-**Ctrl + 3 :** busca menus, procura ações 
+**Ctrl + 3 :** busca de menus, por exemplo, para acessar o gerador de getters e setters digitar ggas
 
 
 ### Navegação:
