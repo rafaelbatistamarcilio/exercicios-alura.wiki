@@ -81,8 +81,10 @@ em cima de um atributo de uma classe, da a opção de criar os getters e setters
 
 **ctrl + R :** durante o debbug, ao acionar o atalho em cima de uma linha, o debbug sera avançado até a linha
 
+**ctrl + shift + D  ou ctrl + shift +  I :** durante o debbug, para mostrar o valor das expressões selecionadas
 
 ### Ações:
+
 **Ctrl + F11 :** executar o método main
 
 
