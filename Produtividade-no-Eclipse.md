@@ -32,11 +32,13 @@ em cima de um atributo de uma classe, da a opção de criar os getters e setters
 
 
 ### Buscas:
-**ctrl + shift + R :** buscar qualquer arquivo em qualquer projeto aberto. Para buscar partes do nome usar *, exemplo: para buscar arquivos com extensão XML buscar por *.xml . Usar as letras maiúsculas de classes como GeradorDeNotasFiscais, buscar por GDNF
+**ctrl + shift + R :** buscar qualquer arquivo em qualquer projeto aberto. Para buscar partes do nome usar *, exemplo: para buscar arquivos com extensão XML buscar por *.xml . Usar as letras maiúsculas de classes como GeradorDeNotasFiscais, buscar por GDNF ou G*D*N*F ou G*D?cais.
 
 **Ctrl + H :** busca refinada mais ampla, pro exemplo buscar strings em diversos arquivos
 
 **ctrl + shift + T :** busca por classes
+
+**ctrl + shift + H :** abre a busca de hierarquia de tipos
 
 **Ctrl+ shift + G :** mostra onde uma classe ou método é utilizado
 
