@@ -20,6 +20,10 @@ em cima de um atributo de uma classe, da a opção de criar os getters e setters
 
 **digitar syso/syse/syss + Ctrl + espaço :** cria um println 
 
+**digitar ifelse + Ctrl + espaço :** cria um condicional
+
+**digitar for + Ctrl + espaço :** cria um iterador a partir de um template  
+
 **alt + shift + R ou ctrl + R**: melhorar o nome de algum elemento
 
 **alt + shift + L**: extrair uma variável a partir de alguma expressão
@@ -74,6 +78,8 @@ em cima de um atributo de uma classe, da a opção de criar os getters e setters
 **Ctrl + N :** novo elemento, pode escolher entre classe etc
 
 **shift + tab :** navega para inputs superiores em um form do eclipse
+
+**ctrl + R :** durante o debbug, ao acionar o atalho em cima de uma linha, o debbug sera avançado até a linha
 
 
 ### Ações:
