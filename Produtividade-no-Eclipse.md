@@ -34,6 +34,8 @@ em cima de um atributo de uma classe, da a opção de criar os getters e setters
 ### Buscas:
 **ctrl + shift + R :** buscar qualquer arquivo em qualquer projeto aberto. Para buscar partes do nome usar *, exemplo: para buscar arquivos com extensão XML buscar por *.xml . Usar as letras maiúsculas de classes como GeradorDeNotasFiscais, buscar por GDNF
 
+**Ctrl + H :** busca refinada mais ampla, pro exemplo buscar strings em diversos arquivos
+
 **ctrl + shift + T :** busca por classes
 
 **Ctrl+ shift + G :** mostra onde uma classe ou método é utilizado
@@ -42,7 +44,7 @@ em cima de um atributo de uma classe, da a opção de criar os getters e setters
 
 **ctrl  + T :** busca por implementações de classes e de métodos, basta acionar o atalho em cima de uma classe ou método
 
-**ctrl + O : ** busca por membros de uma classe (atributos e métodos)
+**ctrl + O : ** busca por membros de uma classe (atributos e métodos), para exibir membros de toda a hierarquia apertar crtl+o 2 vezes
 
 **Ctrl + 3 :** busca de menus, por exemplo, para acessar o gerador de getters e setters digitar ggas
 
