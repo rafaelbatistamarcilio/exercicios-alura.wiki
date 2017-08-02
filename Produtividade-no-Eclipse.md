@@ -5,11 +5,11 @@ em um parâmetro de método com uma variável q precisa ser declarada te dá a o
 Escrever new Classe() e Ctrl + 1 a esquerda do new : cria a declaração com a variável
 em cima de um atributo de uma classe, da a opção de criar os getters e setters
 
-**Alt + shift + L :** declarar variável
-
 **Ctrl + 3 :** busca menus, procura ações 
 
 **F3 ( Em cima da classe/método/variável):** ir para a declaração
+
+**Alt + shift + L :** declarar variável
 
 **Ctrl + .    :**  mover o cursor para o erro mais próximo
 
@@ -37,4 +37,12 @@ em cima de um atributo de uma classe, da a opção de criar os getters e setters
 
 **shift + tab :** navega para inputs superiores em um form do eclipse
 
+**alt + shift + R ou ctrl + 2 R**: melhorar o nome de algum elemento
 
+**alt + shift + L**: extrair uma variável a partir de alguma expressão
+
+**alt + shift + V**:mover algum elemento para um lugar onde ele faça mais sentido
+
+**alt + shift + C:** mudar a assinatura de um método, adicionando, removendo ou reordenando parâmetros, trocando o tipo de retorno, mudando o nome, etc.
+
+**alt + shift + I:** substitui uma chamada de método pelo seu corpo
